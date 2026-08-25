@@ -3,15 +3,60 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>About Us — Serenity Community Management</title>
-    <meta name="description" content="Serenity Community Management is a locally owned Nevada HOA management company serving a select portfolio of associations across the Las Vegas Valley, with nearly two decades of experience in Southern Nevada." />
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-      tailwind.config = { theme: { extend: { fontFamily: { satoshi: ["Satoshi Variable", "sans-serif"], nyghtserif: ["Nyghtserif", "sans-serif"] } } } };
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <title>About Serenity | Las Vegas Community Management</title>
+    <meta name="description" content="Meet the local Nevada team behind Serenity Community Management and learn how we support HOA boards and communities across the Las Vegas Valley." />
+    <link rel="canonical" href="https://serenitycm.net/about" />
+    <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Serenity Community Management" />
+    <meta property="og:title" content="About Serenity | Las Vegas Community Management" />
+    <meta property="og:description" content="Meet the local Nevada team behind Serenity Community Management and learn how we support HOA boards across the Las Vegas Valley." />
+    <meta property="og:url" content="https://serenitycm.net/about" />
+    <meta property="og:image" content="https://serenitycm.net/serenity-community-management-las-vegas.jpg" />
+    <meta property="og:image:alt" content="A residential community in the Las Vegas Valley" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="About Serenity | Las Vegas Community Management" />
+    <meta name="twitter:description" content="Meet the local Nevada team behind Serenity Community Management and learn how we support HOA boards across the Las Vegas Valley." />
+    <meta name="twitter:image" content="https://serenitycm.net/serenity-community-management-las-vegas.jpg" />
+    <link rel="preconnect" href="https://cdn.prod.website-files.com" crossorigin />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "ProfessionalService",
+            "@id": "https://serenitycm.net/#organization",
+            "name": "Serenity Community Management",
+            "url": "https://serenitycm.net/",
+            "logo": "https://serenitycm.net/logo.webp",
+            "telephone": "+1-702-623-0078",
+            "email": "info@serenitycm.net"
+          },
+          {
+            "@type": "AboutPage",
+            "@id": "https://serenitycm.net/about#webpage",
+            "url": "https://serenitycm.net/about",
+            "name": "About Serenity | Las Vegas Community Management",
+            "description": "Meet the local Nevada team behind Serenity Community Management and learn how we support HOA boards and communities across the Las Vegas Valley.",
+            "about": { "@id": "https://serenitycm.net/#organization" },
+            "isPartOf": { "@id": "https://serenitycm.net/#website" },
+            "inLanguage": "en-US"
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://serenitycm.net/" },
+              { "@type": "ListItem", "position": 2, "name": "About Serenity", "item": "https://serenitycm.net/about" }
+            ]
+          }
+        ]
+      }
     </script>
+    <link rel="stylesheet" href="/styles.css" />
     <style>
-      @font-face { font-family: "Satoshi Variable"; src: url("https://cdn.prod.website-files.com/66fef51bb2a32743f5bfff90/66fef51bb2a32743f5bfffe6_Satoshi-Variable.ttf") format("truetype"); font-weight: 300 900; font-style: normal; }
-      @font-face { font-family: "Nyghtserif"; src: url("https://cdn.prod.website-files.com/66fef51bb2a32743f5bfff90/66fef51bb2a32743f5c0004d_NyghtSerif-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; }
+      @font-face { font-family: "Satoshi Variable"; src: url("https://cdn.prod.website-files.com/66fef51bb2a32743f5bfff90/66fef51bb2a32743f5bfffe6_Satoshi-Variable.ttf") format("truetype"); font-weight: 300 900; font-style: normal; font-display: swap; }
+      @font-face { font-family: "Nyghtserif"; src: url("https://cdn.prod.website-files.com/66fef51bb2a32743f5bfff90/66fef51bb2a32743f5c0004d_NyghtSerif-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: swap; }
       * { box-sizing: border-box; }
       html { scroll-behavior: smooth; }
       body { font-family: "Satoshi Variable", sans-serif; }
@@ -25,27 +70,28 @@
     <header class="fixed top-0 inset-x-0 z-[1000] h-[62px] max-w-[1290px] mx-auto rounded-b-[30px]">
       <div class="absolute inset-0 backdrop-blur-[5px] bg-white/90 rounded-b-[30px]"></div>
       <div class="relative h-full max-w-[1300px] mx-auto flex items-center justify-between px-6 md:px-8">
-        <a href="index.html" class="flex items-center no-underline">
-          <img src="logo.png" alt="Serenity Community Management" class="h-12 md:h-14 w-auto" />
+        <a href="/" class="flex items-center no-underline" aria-label="Serenity Community Management home">
+          <img src="logo.webp" alt="Serenity Community Management" width="400" height="328" class="h-12 md:h-14 w-auto" />
         </a>
-        <button id="hamburger" class="md:hidden p-2 text-stone-900" onclick="document.getElementById('nav-menu').classList.toggle('open')">
+        <button id="hamburger" type="button" aria-label="Open navigation menu" aria-controls="nav-menu" class="md:hidden p-2 text-stone-900" onclick="document.getElementById('nav-menu').classList.toggle('open')">
           <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" /></svg>
         </button>
         <nav id="nav-menu" class="absolute md:relative top-[62px] md:top-0 left-0 right-0 md:left-auto md:right-auto bg-white md:bg-transparent rounded-b-[30px] md:rounded-none flex-col md:flex-row items-start md:items-center w-full md:w-auto pb-6 md:pb-0 z-50 shadow-xl md:shadow-none">
           <div class="flex flex-col md:flex-row items-start md:items-center md:gap-7 px-6 md:px-0 pt-4 md:pt-0">
-            <a href="index.html#intro" class="text-[15px] font-bold text-stone-900 py-2 md:py-0 hover:text-emerald-700 transition-colors">Home</a>
-            <a href="about.html" class="text-[15px] font-bold text-emerald-700 py-2 md:py-0 hover:text-emerald-900 transition-colors">About Us</a>
-            <a href="index.html#services" class="text-[15px] font-bold text-stone-900 py-2 md:py-0 hover:text-emerald-700 transition-colors">Services</a>
-            <a href="index.html#resources" class="text-[15px] font-bold text-stone-900 py-2 md:py-0 hover:text-emerald-700 transition-colors">Board Resources</a>
+            <a href="/#intro" class="text-[15px] font-bold text-stone-900 py-2 md:py-0 hover:text-emerald-700 transition-colors">Home</a>
+            <a href="/about" class="text-[15px] font-bold text-emerald-700 py-2 md:py-0 hover:text-emerald-900 transition-colors">About Us</a>
+            <a href="/#services" class="text-[15px] font-bold text-stone-900 py-2 md:py-0 hover:text-emerald-700 transition-colors">Services</a>
+            <a href="/#resources" class="text-[15px] font-bold text-stone-900 py-2 md:py-0 hover:text-emerald-700 transition-colors">Board Resources</a>
           </div>
           <div class="flex flex-col md:flex-row items-stretch md:items-center gap-2 md:gap-3 px-6 md:px-0 md:ml-6 mt-3 md:mt-0">
-            <a href="index.html#proposal" class="bg-stone-900 text-white text-[13px] font-bold px-5 py-3 rounded-[8px] block md:inline-block text-center hover:bg-emerald-800 transition-colors">Request a Proposal</a>
+            <a href="/#proposal" class="bg-stone-900 text-white text-[13px] font-bold px-5 py-3 rounded-[8px] block md:inline-block text-center hover:bg-emerald-800 transition-colors">Request a Proposal</a>
             <a href="https://app.serenitycm.net/homeowner/login" target="_blank" rel="noopener noreferrer" class="bg-emerald-700 text-white text-[13px] font-bold px-5 py-3 rounded-[8px] block md:inline-block text-center hover:bg-emerald-800 transition-colors">Homeowner Portal</a>
           </div>
         </nav>
       </div>
     </header>
 
+    <main>
     <!-- ===== HERO ===== -->
     <section class="pt-[120px] md:pt-[150px] pb-12 px-6 md:px-8 bg-stone-50 border-b border-stone-200">
       <div class="max-w-[900px] mx-auto text-center">
@@ -57,7 +103,7 @@
           We believe exceptional community management begins with strong relationships, responsive communication, and a commitment to doing what's right for the communities we serve.
         </p>
         <div class="flex flex-wrap items-center justify-center gap-3 mt-8">
-          <a href="index.html#proposal" class="bg-stone-900 text-white text-sm font-bold px-6 py-3 rounded-[8px] hover:bg-emerald-800 transition-colors">Request a Proposal</a>
+          <a href="/#proposal" class="bg-stone-900 text-white text-sm font-bold px-6 py-3 rounded-[8px] hover:bg-emerald-800 transition-colors">Request a Proposal</a>
         </div>
       </div>
     </section>
@@ -66,7 +112,7 @@
     <section class="px-6 md:px-8 py-16 md:py-24">
       <div class="max-w-[1100px] mx-auto grid md:grid-cols-2 gap-10 md:gap-16 items-center">
         <div class="rounded-[40px] overflow-hidden h-[320px] md:h-[460px]">
-          <img src="community-bg.jpg" alt="A Serenity-managed community" class="w-full h-full object-cover" />
+          <img src="community-bg.webp" alt="Residential community in the Las Vegas Valley" width="1535" height="1024" loading="lazy" class="w-full h-full object-cover" />
         </div>
         <div>
           <p class="text-emerald-700 font-semibold text-sm uppercase tracking-wide">Who we are</p>
@@ -150,7 +196,7 @@
             </div>
             <p class="font-nyghtserif text-xl md:text-2xl text-stone-800 italic mt-6">"Bringing Clarity, Organization, and Peace of Mind to Every Community."</p>
             <div class="text-stone-600 leading-relaxed mt-5 space-y-4">
-              <p>Doree Seaver is a seasoned HOA management executive with more than two decades of experience leading community operations, financial management, governance, compliance, and resident relations throughout Southern Nevada.</p>
+              <p>Doree Seaver is a seasoned community management executive with more than two decades of experience leading community operations, financial management, governance, compliance, and resident relations throughout Southern Nevada.</p>
               <p>Over the course of her career, Doree has held leadership roles including Community Manager, Supervising Community Manager, Regional Director, and Business Owner. Her extensive background includes portfolio and onsite management, association budgeting, board governance, vendor oversight, maintenance operations, policy development, collections, and strategic planning.</p>
               <p>As Owner and Supervising Community Manager of Serenity Community Management, Doree provides executive oversight for association operations while maintaining a hands-on approach to client service.</p>
               <p>She is known for building strong relationships, resolving complex challenges, and delivering practical solutions that support the long-term success of the communities she serves.</p>
@@ -168,11 +214,11 @@
             </div>
             <p class="font-nyghtserif text-xl md:text-2xl text-stone-800 italic mt-6">"Bringing structure, accountability, financial clarity, and peace of mind to every community we serve."</p>
             <div class="text-stone-600 leading-relaxed mt-5 space-y-4">
-              <p>Trevon Ross serves as the Chief Operating Officer of Serenity Community Management, where he oversees company operations, financial systems, compliance workflows, client service, and vendor accountability. With years of experience in accounting, financial management, tax strategy, and operational leadership, he brings a strong financial and systems-driven approach to HOA management.</p>
+              <p>Trevon Ross serves as the Chief Operating Officer of Serenity Community Management, where he oversees company operations, financial systems, compliance workflows, client service, and vendor accountability. With years of experience in accounting, financial management, tax strategy, and operational leadership, he brings a strong financial and systems-driven approach to community management.</p>
               <p>He holds an MBA in Accounting and a Master of Science in Accounting from American Military University, and is currently completing his dissertation for a Doctor of Business Administration in Accounting at Liberty University — further strengthening his expertise in accounting standards, financial oversight, ethics, and organizational leadership.</p>
               <p>As COO, Trevon ensures the company operates with transparency, efficiency, and professionalism. His leadership focuses on building strong internal systems, supporting HOA boards, strengthening financial reporting, and creating consistent service standards across every community served.</p>
               <p>His accounting background allows him to help communities maintain financial clarity, reduce operational risk, and make informed board-level decisions — pairing accurate financial oversight with proactive planning, vendor accountability, and dependable follow-through.</p>
-              <p>Under Trevon's operational leadership, Serenity Community Management remains focused on delivering exceptional HOA management built on clarity, accountability, communication, financial transparency, and peace of mind.</p>
+              <p>Under Trevon's operational leadership, Serenity Community Management remains focused on delivering exceptional community management built on clarity, accountability, communication, financial transparency, and peace of mind.</p>
             </div>
           </article>
           <!-- Daniel M. Perez -->
@@ -200,25 +246,26 @@
         <h2 class="font-nyghtserif text-3xl md:text-5xl leading-tight">We're your trusted partner in building stronger communities.</h2>
         <p class="text-stone-300 text-lg mt-5 max-w-[640px] mx-auto">Tell us about your community and we'll put together a proposal tailored to your association's needs.</p>
         <div class="flex flex-wrap items-center justify-center gap-3 mt-8">
-          <a href="index.html#proposal" class="bg-emerald-700 text-white text-sm font-bold px-7 py-3.5 rounded-[8px] hover:bg-emerald-600 transition-colors">Request a Proposal</a>
+          <a href="/#proposal" class="bg-emerald-700 text-white text-sm font-bold px-7 py-3.5 rounded-[8px] hover:bg-emerald-600 transition-colors">Request a Proposal</a>
           <a href="tel:+17026230078" class="bg-white/10 text-white text-sm font-bold px-7 py-3.5 rounded-[8px] hover:bg-white/20 transition-colors">Call (702) 623-0078</a>
         </div>
       </div>
     </section>
 
+    </main>
     <!-- ===== FOOTER ===== -->
     <footer class="bg-stone-900 text-white px-6 md:px-8 py-14 border-t border-white/10">
       <div class="max-w-[1200px] mx-auto flex flex-col md:flex-row md:items-center md:justify-between gap-8">
         <div>
-          <img src="logo.png" alt="Serenity Community Management" class="h-14 w-auto brightness-0 invert" />
-          <p class="text-stone-400 mt-4 max-w-[320px]">Professional HOA management that puts your community first.</p>
+          <img src="logo.webp" alt="Serenity Community Management" width="400" height="328" loading="lazy" class="h-14 w-auto brightness-0 invert" />
+          <p class="text-stone-400 mt-4 max-w-[320px]">Professional community management that puts your community first.</p>
         </div>
         <nav class="flex flex-col gap-2">
-          <a href="index.html#intro" class="text-stone-300 hover:text-white transition-colors">Home</a>
-          <a href="about.html" class="text-stone-300 hover:text-white transition-colors">About Us</a>
-          <a href="index.html#services" class="text-stone-300 hover:text-white transition-colors">Services</a>
-          <a href="index.html#resources" class="text-stone-300 hover:text-white transition-colors">Board Resources</a>
-          <a href="index.html#proposal" class="text-stone-300 hover:text-white transition-colors">Request a Proposal</a>
+          <a href="/#intro" class="text-stone-300 hover:text-white transition-colors">Home</a>
+          <a href="/about" class="text-stone-300 hover:text-white transition-colors">About Us</a>
+          <a href="/#services" class="text-stone-300 hover:text-white transition-colors">Services</a>
+          <a href="/#resources" class="text-stone-300 hover:text-white transition-colors">Board Resources</a>
+          <a href="/#proposal" class="text-stone-300 hover:text-white transition-colors">Request a Proposal</a>
           <a href="https://app.serenitycm.net/homeowner/login" target="_blank" rel="noopener noreferrer" class="text-stone-300 hover:text-white transition-colors">Homeowner Portal</a>
         </nav>
         <div class="text-stone-400">

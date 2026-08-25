@@ -8,3 +8,6 @@ workspace/
 
 # System files
 .DS_Store
+
+# Local build dependencies
+node_modules/
